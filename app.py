@@ -63,7 +63,7 @@ DUPLAS_MAPA_INICIAL = {
     "Dupla 3": "Francisca Salazar-Tiare Riquelme",
     "Dupla 4": "Laura Arancibia-Alan Zamora",
     "Dupla 5": "Maida Muñoz-Valeria Orellana",
-    "Dupla 6": "Marcelo Huento-María Constanza Correa",
+    "Dupla 6": "Romina Ruiz-María Constanza Correa",
     "Dupla 7": "Solange Alegría-Francisco Carvajal"
 }
 
